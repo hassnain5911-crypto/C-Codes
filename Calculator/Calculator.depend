@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1769254967 source:d:\c\calculator\main.c
+	<stdio.h>
+	<stdlib.h>
+

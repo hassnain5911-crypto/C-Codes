@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1769768120 source:d:\c\phoon book  2\main.c
+	<stdio.h>
+	<stdlib.h>
+
